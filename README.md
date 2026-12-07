@@ -54,13 +54,6 @@ Java / Spring Boot / Kotlin / Python / JavaScript / HTML / CSS / MySQL / SQL / C
 | **Introducción a la infraestructura en la nube: arquitectura y servicios de Azure** | Microsoft Learn | 5 dic 2026 | [Verificar](https://learn.microsoft.com/es-mx/users/pilgram-2860/achievements/print/qgkur8se?tab=tab-learning-paths) |
 | **Describir los componentes arquitectónicos principales de Azure** | Microsoft Learn | 4 dic 2026 | [Verificar](https://learn.microsoft.com/es-mx/users/pilgram-2860/achievements/print/wqy4lvmn) |
 
-
-<div align="center">
-
-<img src="123.jpg" alt="Estrella"width="1000" height="250">
-
-</div>
-
 ---
 
 ## PROYECTOS
@@ -91,23 +84,10 @@ Otros trabajos: TODO ACCESIBLE (diagnóstico de accesibilidad con Kotlin + MySQL
 
 [LinkedIn](https://www.linkedin.com/in/jacqueline-pilgram-montes-de-oca-3b625b3b2/) / [Gmail](mailto:jacqueline239363@gmail.com) / [GitHub](https://github.com/PilgramJacqueline)
 
-<div align="center">
-
-<img src="sleeping.jpeg" alt="Estrella" width="1000" height="250">
-
-</div>
-
-
 ---
 
 <div align="center">
 
 <img src="assets/stars.svg" alt="Estrellas" width="100%">
-
-</div>
-
-<div align="center">
-
-<img src="333.jpg" alt="Estrella" width="1000" height="250">
 
 </div>
