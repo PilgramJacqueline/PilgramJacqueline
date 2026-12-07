@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90" role="img" aria-label="Divisor de estrellas">
+  <rect width="900" height="90" fill="#000000"/>
+  <g fill="#ffffff">
+    <circle cx="120" cy="45" r="1.3"/><circle cx="168" cy="30" r="1"/><circle cx="205" cy="58" r="1.6"/>
+    <circle cx="252" cy="38" r="1"/><circle cx="298" cy="52" r="1.2"/><circle cx="335" cy="24" r="1"/>
+    <circle cx="372" cy="66" r="1.4"/><circle cx="410" cy="42" r="1"/><circle cx="455" cy="30" r="1.2"/>
+    <circle cx="500" cy="60" r="1"/><circle cx="545" cy="36" r="1.5"/><circle cx="590" cy="52" r="1"/>
+    <circle cx="635" cy="28" r="1.3"/><circle cx="680" cy="62" r="1"/><circle cx="728" cy="40" r="1.5"/>
+    <circle cx="775" cy="55" r="1"/><circle cx="820" cy="32" r="1.2"/>
+  </g>
+  <path d="M40 45 H380 M520 45 H860" stroke="#ffffff" stroke-width="1" opacity="0.35"/>
+  <path d="M450 16 L456 36 L476 36 L460 48 L466 68 L450 56 L434 68 L440 48 L424 36 L444 36 Z" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+  <g fill="#ffffff" opacity="0.7">
+    <circle cx="450" cy="42" r="1.4"/><circle cx="450" cy="52" r="1"/>
+  </g>
+</svg>
