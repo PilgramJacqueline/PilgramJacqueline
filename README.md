@@ -91,3 +91,11 @@ Otros trabajos: TODO ACCESIBLE (diagnóstico de accesibilidad con Kotlin + MySQL
 <img src="assets/stars.svg" alt="Estrellas" width="100%">
 
 </div>
+
+<div align="center">
+
+<img src="869757746844798135" alt="Estrella" width="260">
+
+<img src="assets/stars.svg" alt="Estrellas" width="100%">
+
+</div>
