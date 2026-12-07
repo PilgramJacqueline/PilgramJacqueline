@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo.jpg" alt="Estrella" width="260">
+<img src="logo.jpg" alt="Estrella" width="500">
 
 ## JACQUELINE PILGRAM MONTES DE OCA
 
@@ -57,7 +57,7 @@ Java / Spring Boot / Kotlin / Python / JavaScript / HTML / CSS / MySQL / SQL / C
 
 <div align="center">
 
-<img src="333.jpg" alt="Estrella" width="260">
+<img src="123.jpg" alt="Estrella" width="500">
 
 </div>
 
@@ -93,7 +93,7 @@ Otros trabajos: TODO ACCESIBLE (diagnóstico de accesibilidad con Kotlin + MySQL
 
 <div align="center">
 
-<img src="sleeping.jpeg" alt="Estrella" width="260">
+<img src="sleeping.jpeg" alt="Estrella" width="500">
 
 </div>
 
@@ -108,6 +108,6 @@ Otros trabajos: TODO ACCESIBLE (diagnóstico de accesibilidad con Kotlin + MySQL
 
 <div align="center">
 
-<img src="333.jpg" alt="Estrella" width="260">
+<img src="333.jpg" alt="Estrella" width="500">
 
 </div>
