@@ -20,8 +20,6 @@ Abro esta crónica al mundo de los repositorios. Aquí guardo mis herramientas, 
 
 Estudiante de **Tecnología Superior Universitaria en Desarrollo de Software Multiplataforma** en la [UTEZ](https://www.utez.edu.mx/). Me muevo entre el desarrollo, las redes y la infraestructura en la nube. Responsable, organizada y siempre dispuesta a aprender nuevas herramientas y procesos.
 
-Anime favorito: **Shingeki no Kyojin**.
-
 ---
 
 ## STACK
