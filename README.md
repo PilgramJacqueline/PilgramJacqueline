@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="descarga%20(1).jpg" alt="Estrella" width="260">
+<img src="logo.jpg" alt="Estrella" width="260">
 
 ## JACQUELINE PILGRAM MONTES DE OCA
 
@@ -54,6 +54,13 @@ Java / Spring Boot / Kotlin / Python / JavaScript / HTML / CSS / MySQL / SQL / C
 | **Introducción a la infraestructura en la nube: arquitectura y servicios de Azure** | Microsoft Learn | 5 dic 2026 | [Verificar](https://learn.microsoft.com/es-mx/users/pilgram-2860/achievements/print/qgkur8se?tab=tab-learning-paths) |
 | **Describir los componentes arquitectónicos principales de Azure** | Microsoft Learn | 4 dic 2026 | [Verificar](https://learn.microsoft.com/es-mx/users/pilgram-2860/achievements/print/wqy4lvmn) |
 
+
+<div align="center">
+
+<img src="333.jpg" alt="Estrella" width="260">
+
+</div>
+
 ---
 
 ## PROYECTOS
@@ -84,6 +91,13 @@ Otros trabajos: TODO ACCESIBLE (diagnóstico de accesibilidad con Kotlin + MySQL
 
 [LinkedIn](https://www.linkedin.com/in/jacqueline-pilgram-montes-de-oca-3b625b3b2/) / [Gmail](mailto:jacqueline239363@gmail.com) / [GitHub](https://github.com/PilgramJacqueline)
 
+<div align="center">
+
+<img src="sleeping.jpg" alt="Estrella" width="260">
+
+</div>
+
+
 ---
 
 <div align="center">
@@ -94,6 +108,6 @@ Otros trabajos: TODO ACCESIBLE (diagnóstico de accesibilidad con Kotlin + MySQL
 
 <div align="center">
 
-<img src="869757746844798135.jpg" alt="Estrella" width="260">
+<img src="333.jpg" alt="Estrella" width="260">
 
 </div>
