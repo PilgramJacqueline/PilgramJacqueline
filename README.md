@@ -57,7 +57,7 @@ Java / Spring Boot / Kotlin / Python / JavaScript / HTML / CSS / MySQL / SQL / C
 
 <div align="center">
 
-<img src="123.jpg" alt="Estrella" width="500">
+<img src="123.jpg" alt="Estrella"width="1000" height="250">
 
 </div>
 
@@ -93,7 +93,7 @@ Otros trabajos: TODO ACCESIBLE (diagnóstico de accesibilidad con Kotlin + MySQL
 
 <div align="center">
 
-<img src="sleeping.jpeg" alt="Estrella" width="500">
+<img src="sleeping.jpeg" alt="Estrella" width="1000" height="250">
 
 </div>
 
@@ -108,6 +108,6 @@ Otros trabajos: TODO ACCESIBLE (diagnóstico de accesibilidad con Kotlin + MySQL
 
 <div align="center">
 
-<img src="333.jpg" alt="Estrella" width="500">
+<img src="333.jpg" alt="Estrella" width="1000" height="250">
 
 </div>
