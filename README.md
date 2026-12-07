@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo.jpg" alt="Estrella" width="500" height="150">
+<img src="logo.jpg" alt="Estrella" width="1000" height="150">
 
 ## JACQUELINE PILGRAM MONTES DE OCA
 
